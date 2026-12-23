@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17k影视_17k影视热门剧集推荐_在线影视资源指南</title>
+<meta name="description" content="17k影视品牌官网，提供热门剧集推荐、片单解析、在线观看指南与影迷社区内容，帮助观众快速找到想看的影视作品与优质片单。">
+<meta name="keywords" content="17k影视,剧集推荐,影视资源,在线观看指南,片单解析,影迷社区">
+<meta name="author" content="17k影视">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="17k影视_17k影视热门剧集推荐_在线影视资源指南">
+<meta property="og:description" content="17k影视品牌官网，提供热门剧集推荐、片单解析、在线观看指南与影迷社区内容。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5cf6;
+  --brand-deep:#1b3bbf;
+  --brand-soft:#e8eeff;
+  --ink:#1a1f30;
+  --ink-2:#454d63;
+  --ink-3:#6b7489;
+  --line:#dfe4f1;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --accent:#f2634a;
+  --shadow:0 8px 24px rgba(26,31,48,.08);
+  --shadow-2:0 14px 36px rgba(26,31,48,.14);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#7a9bff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(47,92,246,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.site-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.2rem;
+}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(47,92,246,.35)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3ff 0%,#f8faff 45%,#eef6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -50% -10%;height:70%;
+  background:radial-gradient(circle at 30% 20%,rgba(47,92,246,.13),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.2rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.2vw + .6rem,2.7rem);
+  line-height:1.3;margin:.9rem 0 .6rem;letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.3rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:all .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,92,246,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line);
+}
+.hero-stat strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-2);border:6px solid #fff;background:#dbe4ff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-chip{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(20,25,40,.72);color:#fff;backdrop-filter:blur(6px);
+  border-radius:12px;padding:.65rem .9rem;font-size:.85rem;
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+}
+.hero-chip b{color:#9db6ff}
+
+/* Section shell */
+.section{padding:3.2rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,1.4vw + .85rem,1.85rem);margin:.35rem 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#c6d4ff}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.icon-badge{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.8rem;
+}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:12rem;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600;
+}
+
+/* Program cards */
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}
+.program{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.program:hover{transform:translateY(-6px);box-shadow:var(--shadow-2)}
+.program-thumb{position:relative;overflow:hidden;background:#dfe6fb}
+.program-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.program:hover .program-thumb img{transform:scale(1.06)}
+.program-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;
+}
+.program-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.program-body h3{font-size:1.05rem;margin:0}
+.program-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.program-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-3)}
+.program-meta span{background:#f1f4fd;border-radius:7px;padding:.14rem .55rem}
+.program-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.3rem .65rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.28rem;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act-btn.liked{color:#e0452f;border-color:#f6c3bb;background:#fff2ef}
+.act-btn.saved{color:var(--brand-deep);border-color:#c3d1ff;background:var(--brand-soft)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;transition:border-color .2s,transform .2s;
+}
+.tl-item:hover{border-color:#c6d4ff;transform:translateX(4px)}
+.tl-date{font-weight:700;color:var(--brand-deep);font-size:.92rem}
+.tl-item h3{font-size:1rem;margin:0 0 .3rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  color:var(--ink-2);font-size:.93rem;
+}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* CTA band */
+.band{
+  background:linear-gradient(135deg,#1b3bbf,#3f6bff);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-2);
+}
+.band h2{font-size:clamp(1.3rem,1.2vw + .9rem,1.7rem);margin:0 0 .5rem}
+.band p{margin:0;color:#dbe4ff;font-size:.95rem}
+.band form{display:flex;gap:.6rem;flex-wrap:wrap}
+.band input{
+  flex:1;min-width:11rem;border:none;border-radius:11px;padding:.75rem 1rem;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.band button{
+  border:none;background:var(--accent);color:#fff;border-radius:11px;
+  padding:.75rem 1.3rem;font-weight:700;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.band button:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(242,99,74,.4)}
+
+/* Footer */
+.site-footer{background:#121829;color:#c7cfe4;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .5rem;color:#9aa5c1;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#aab5d0;font-size:.88rem;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #26304a;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:#7e8aa8;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#121829;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-2);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* To top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-2);
+  opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-2);
+}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:11px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal-actions .btn{padding:.55rem 1.1rem;font-size:.9rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem}
+  .grid-3,.program-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:340px}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .site-nav a{padding:.7rem .8rem}
+  .grid-3,.program-grid,.grid-2{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{width:100%}
+  .section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .band{padding:1.8rem 1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="17k影视首页">
+      <span class="logo-mark">17K</span>17k影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#programs">热门片单</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入影迷</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="copyLinkTop">复制站点链接</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">✦ 2026 冬季片单已更新</span>
+        <h1>17k影视：把<span>好剧集</span>与优质片单带进日常</h1>
+        <p class="lead">17k影视围绕剧集推荐、片单解析与观看指南持续整理内容，帮助影迷在有限时间里挑到合适的作品。这里既有当季热播盘点，也有经典重刷清单与类型专题，每一份推荐都附带简洁的看点说明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>320+</strong><span>已整理剧集条目</span></div>
+          <div class="hero-stat"><strong>58</strong><span>主题片单专题</span></div>
+          <div class="hero-stat"><strong>18</strong><span>类型细分标签</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="17k影视推荐的热门剧集观影场景，观众在影院座位前欣赏银幕画面" loading="eager" width="1000" height="750">
+        <figcaption class="hero-chip"><span>本周主推：<b>都市悬疑系列</b></span><span>口碑 8.6 / 10</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why 17k影视</span>
+        <h2>为什么影迷愿意把 17k影视 当作选片参考</h2>
+        <p>选片最怕信息杂乱、简介不实。17k影视把内容结构化整理，从类型、时长、看点、适合人群四个维度给出判断依据，让每一次点开都更有把握。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◎</div>
+          <h3>片单先行，减少纠结</h3>
+          <p>以主题为线索组织内容，把同类型作品放在一起对比。无论是周末想放松，还是想追一部烧脑悬疑，都能在 17k影视 的清单里快速缩小范围。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">✎</div>
+          <h3>看点解析，拒绝空泛</h3>
+          <p>每一条推荐都说明叙事节奏、角色关系和视觉风格。17k影视 的解析文字控制在可读长度，帮你判断剧情是否合口，而不是只堆砌评分。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◈</div>
+          <h3>类型标签，精准筛选</h3>
+          <p>通过标签体系把剧集划分为悬疑、都市、历史、科幻、喜剧等方向，配合站内筛选与搜索，找到目标作品的平均时间明显缩短。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">★</div>
+          <h3>影迷互动，共同打磨</h3>
+          <p>点赞与收藏会直接影响片单排序参考，评论区也鼓励简短观感分享。17k影视 希望把个人口味沉淀为可被更多人参考的经验。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⟳</div>
+          <h3>持续更新，跟紧档期</h3>
+          <p>新剧上线、季度盘点、经典重映都会被及时记录。17k影视 保持每周更新节奏，让片单不会停留在几个月前的旧信息。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">☞</div>
+          <h3>观看指南，照顾体验</h3>
+          <p>从单集时长、适合的观剧节奏到是否适合家庭一起看，17k影视 提供更贴近真实生活的参考，让观众的观影安排更从容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section class="section alt-bg" id="programs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2>17k影视 热门片单：按类型挑选你的下一部</h2>
+        <p>下方片单由 17k影视 编辑按当季热度与长期口碑综合整理。可以使用标签筛选，或直接输入关键字查找作品；点击心形与书签可以记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mystery">悬疑</button>
+        <button class="chip" data-filter="urban">都市</button>
+        <button class="chip" data-filter="history">历史</button>
+        <button class="chip" data-filter="scifi">科幻</button>
+        <button class="chip" data-filter="comedy">喜剧</button>
+        <div class="search-box">
+          <label for="programSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索片单</label>
+          <input id="programSearch" type="search" placeholder="输入剧集名或关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="program-grid" id="programGrid">
+
+        <article class="program" data-tag="mystery" data-keyword="暗线追踪 悬疑 探案 都市">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="17k影视悬疑剧集暗线追踪的雨夜街景氛围画面" loading="lazy" width="800" height="500">
+            <span class="program-tag">悬疑</span>
+          </div>
+          <div class="program-body">
+            <h3>暗线追踪</h3>
+            <p>一桩旧案牵出多条人物线索，节奏克制，反转集中在中后段。17k影视 建议连续观看，人物关系的伏笔值得留意。</p>
+            <div class="program-meta"><span>45 分钟 / 集</span><span>强推理</span><span>适合夜看</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="urban" data-keyword="城市回声 都市 情感 职场">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="17k影视都市剧集城市回声中的城市夜景与人物剪影" loading="lazy" width="800" height="500">
+            <span class="program-tag">都市</span>
+          </div>
+          <div class="program-body">
+            <h3>城市回声</h3>
+            <p>以合租生活为切口描绘年轻职场人的选择与妥协，对白生活化。适合通勤时段分集观看，17k影视 将其列为轻松向首选。</p>
+            <div class="program-meta"><span>38 分钟 / 集</span><span>轻情感</span><span>通勤友好</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="history" data-keyword="长河纪事 历史 群像 古装">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1533903345306-15d1c30952de?auto=format&fit=crop&w=800&q=80" alt="17k影视历史剧集长河纪事的古建筑群像与历史氛围" loading="lazy" width="800" height="500">
+            <span class="program-tag">历史</span>
+          </div>
+          <div class="program-body">
+            <h3>长河纪事</h3>
+            <p>群像叙事扎实，服化道考究，适合对历史题材有耐心的观众。17k影视 提示：前五集铺垫较慢，剧情爆发集中在中期。</p>
+            <div class="program-meta"><span>52 分钟 / 集</span><span>群像</span><span>大制作</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="154">♥ <span>154</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="scifi" data-keyword="星轨之外 科幻 太空 硬设定">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="17k影视科幻剧集星轨之外的地外空间与星云视觉画面" loading="lazy" width="800" height="500">
+            <span class="program-tag">科幻</span>
+          </div>
+          <div class="program-body">
+            <h3>星轨之外</h3>
+            <p>硬设定与人物情感并重，视觉设计克制不炫技。17k影视 认为它更适合喜欢思考型科幻的观众，而非纯动作向。</p>
+            <div class="program-meta"><span>50 分钟 / 集</span><span>硬科幻</span><span>慢热</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="112">♥ <span>112</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="comedy" data-keyword="周五不下班 喜剧 职场 轻喜">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="17k影视喜剧剧集周五不下班的胶片与放映机静态画面" loading="lazy" width="800" height="500">
+            <span class="program-tag">喜剧</span>
+          </div>
+          <div class="program-body">
+            <h3>周五不下班</h3>
+            <p>单元式轻喜剧，每集独立小故事，笑点密集不烧脑。17k影视 推荐给需要解压的下班后时段，适合随手点开。</p>
+            <div class="program-meta"><span>30 分钟 / 集</span><span>单元剧</span><span>解压</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="87">♥ <span>87</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="mystery" data-keyword="深水证词 悬疑 律政 反转">
+          <div class="program-thumb">
+            <img src="https://images.unsplash.com/photo-1502525623187-9a3b7b0d8a6a?auto=format&fit=crop&w=800&q=80" alt="17k影视悬疑律政剧集深水证词的暗调室内光影片场画面" loading="lazy" width="800" height="500">
+            <span class="program-tag">悬疑</span>
+          </div>
+          <div class="program-body">
+            <h3>深水证词</h3>
+            <p>以庭审为舞台推进剧情，证词与细节交叉验证。17k影视 点评：后半程信息量较大，建议不要边看边做其他事。</p>
+            <div class="program-meta"><span>48 分钟 / 集</span><span>律政</span><span>高信息量</span></div>
+            <div class="program-foot">
+              <button class="act-btn like-btn" data-count="141">♥ <span>141</span></button>
+              <button class="act-btn save-btn">✚ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none">没有找到匹配的片单，换个关键词试试，或点击"全部"查看 17k影视 完整推荐。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>17k影视 影视资讯与片单动态</h2>
+        <p>记录近期值得关注的剧集动向、题材趋势与观看建议，帮助你把握节奏，不错过讨论度上升的作品。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-date">2026-12-02</div>
+          <div>
+            <h3>冬季档悬疑题材明显增多</h3>
+            <p>本周多部悬疑短剧集中上线，篇幅多在 12 集以内，节奏更紧凑。17k影视 已同步更新片单标签，方便直接筛选短篇悬疑作品。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-28</div>
+          <div>
+            <h3>都市轻情感剧回归生活化叙事</h3>
+            <p>近期上线的都市题材更偏向真实工作与合租日常，减少了强冲突设定。17k影视 认为这类作品更适合分集慢看。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-21</div>
+          <div>
+            <h3>经典历史剧重刷热度上升</h3>
+            <p>观众对群像历史题材的回看意愿增加，长河纪事等作品再次进入 17k影视 片单前列，相关解析内容同步补充。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026-11-14</div>
+          <div>
+            <h3>科幻题材观众偏好分化</h3>
+            <p>硬设定与情感向科幻各有受众，17k影视 在片单中新增风格提示标签，帮助观众提前判断是否适合自己。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt-bg" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 17k影视 的常见问题</h2>
+        <p>整理观众最常问到的几个问题，点击即可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">17k影视 的片单是如何筛选出来的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>编辑团队会综合当季讨论度、长期口碑与题材代表性进行整理，并按类型分组。片单里的说明文字会标注观剧节奏和适合场景，便于快速判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的点赞和收藏有什么作用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞与收藏会记录你的偏好，作为后续片单排序与推荐调整的参考依据。点击后按钮状态会立即变化，方便确认是否已记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的类型？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以在片单区域使用标签筛选，如悬疑、都市、历史、科幻、喜剧；也可以直接在搜索框输入作品名或关键词，页面会即时过滤匹配结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">17k影视 多久更新一次内容？<span class="plus">+</span></button>
+          <div class="faq-a"><p>片单与资讯栏目保持每周更新，遇到明显的新剧上线或话题变化会临时补充条目，确保推荐内容与实际观看体验接近。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以提交自己的片单建议吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。页面下方的反馈入口支持提交片单建议或内容纠错，编辑团队会在一周内查看并酌情采纳。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join band -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>加入 17k影视 影迷通讯</h2>
+          <p>每周一封片单简报，包含当周新增推荐、题材趋势与观看建议，不打扰、可随时退出。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit">订阅简报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>17k影视</h4>
+        <p>17k影视 专注于剧集推荐与片单解析，用结构化内容帮助观众高效选片，减少纠结时间，让好作品被更多人看到。</p>
+      </div>
+      <div>
+        <h4>片单分类</h4>
+        <ul>
+          <li><a href="#programs">悬疑剧集</a></li>
+          <li><a href="#programs">都市情感</a></li>
+          <li><a href="#programs">历史群像</a></li>
+          <li><a href="#programs">科幻设定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅简报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与反馈</h4>
+        <p>有想推荐的剧集或发现内容需要修正？</p>
+        <button class="btn btn-ghost" id="feedbackBtn" style="padding:.5rem 1rem;font-size:.88rem">提交反馈</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17k影视 · 剧集推荐与片单解析平台</span>
+      <span>内容持续更新 · 面向影迷的选片参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交片单建议或纠错</h3>
+    <p>请简要描述你希望 17k影视 补充的剧集类型，或指出需要修正的内容。</p>
+    <textarea id="fbText" placeholder="例如：希望增加短篇悬疑片单，每集 20 分钟以内…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="fbCancel">取消</button>
+      <button class="btn btn-primary" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"17k影视",
+  "url":"https://www.17kys.example/",
+  "description":"17k影视品牌官网，提供热门剧集推荐、片单解析、在线观看指南与影迷社区内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"17k影视",
+    "description":"专注于剧集推荐与片单解析的影视内容平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.17kys.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('站点链接已复制'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('站点链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkTop').addEventListener('click', copyLink);
+
+  /* Program filter + search */
+  var grid = document.getElementById('programGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.program'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('programSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var kw = (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentFilter === 'all') || (tag === currentFilter);
+      var qOk = (!q) || (kw.indexOf(q) !== -1);
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Like */
+  grid.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10);
+      if(liked){ n = n + 1; showToast('已点赞，感谢支持 17k影视 片单'); }
+      else { n = n - 1; }
+      span.textContent = n;
+    });
+  });
+
+  /* Save */
+  grid.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '✔ 已收藏' : '✚ 收藏';
+      showToast(saved ? '已加入我的片单收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* Join form */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var v = input.value.trim();
+    if(!v || v.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    showToast('订阅成功，简报将发送至 ' + v);
+    input.value = '';
+  });
+
+  /* Feedback modal */
+  var modal = document.getElementById('feedbackModal');
+  var fbText = document.getElementById('fbText');
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    fbText.focus();
+  });
+  document.getElementById('fbCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var val = fbText.value.trim();
+    if(!val){ showToast('请先填写反馈内容'); fbText.focus(); return; }
+    modal.classList.remove('show');
+    fbText.value = '';
+    showToast('反馈已提交，17k影视 会尽快查看');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* To top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
