@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私人精品货源网站_源头工厂直供_一件代发货源平台</title>
+<meta name="description" content="私人精品货源网站聚焦源头工厂直供，提供服饰、美妆、家居、数码等精品一件代发货源，支持小批量拿样、实时同步库存与品牌授权对接。">
+<meta name="keywords" content="私人精品货源网站,源头工厂直供,一件代发货源,精品货源平台,小批量拿样">
+<meta name="author" content="臻源汇私人精品货源网站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="私人精品货源网站_源头工厂直供_一件代发货源平台">
+<meta property="og:description" content="源头工厂直供，服饰、美妆、家居、数码精品货源一站对接，支持小批量拿样与一件代发。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#123d6b;
+  --brand-2:#1a6ba8;
+  --brand-3:#2f9ec4;
+  --accent:#e8a33d;
+  --accent-2:#c9781f;
+  --ink:#17212c;
+  --ink-2:#42505f;
+  --ink-3:#6b7887;
+  --line:#dde5ec;
+  --bg:#f4f7fa;
+  --bg-2:#eaf1f6;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,61,107,.10);
+  --shadow-sm:0 4px 14px rgba(18,61,107,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(244,247,250,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.02em;font-size:1.12rem;color:var(--brand);white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.95rem;flex:none;box-shadow:var(--shadow-sm)}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:.14em}
+.nav{margin-left:auto}
+.nav ul{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.5rem .68rem;border-radius:8px;font-size:.92rem;color:var(--ink-2);white-space:nowrap;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:#dceaf5;color:var(--brand)}
+.nav a.is-active{color:var(--brand);font-weight:700;background:#dceaf5}
+.header-cta{padding:.55rem 1.05rem;border-radius:999px;background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;box-shadow:var(--shadow-sm);transition:transform .2s,background .2s}
+.header-cta:hover{background:var(--brand-2);transform:translateY(-2px)}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;place-items:center}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.2s}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0f3358 0%,#174f83 45%,#1d7aa3 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,rgba(232,163,61,.35),transparent 62%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:.45rem;padding:.32rem .85rem;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);font-size:.8rem;letter-spacing:.05em;margin:0 0 1rem}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);font-style:normal;box-shadow:0 0 0 4px rgba(232,163,61,.28)}
+.hero h1{margin:0 0 .85rem;font-size:clamp(1.7rem,3.5vw,2.65rem);line-height:1.28;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd28a}
+.hero p.lead{margin:0 0 1.5rem;font-size:1.02rem;color:#d5e6f4;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 8px 22px rgba(232,163,61,.32)}
+.btn-primary:hover{background:#f2b451;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li{min-width:88px}
+.hero-stats b{display:block;font-size:1.45rem;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#bcd6ea}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 24px 50px rgba(6,24,42,.42);aspect-ratio:4/3;object-fit:cover}
+.hero-chip{position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;color:var(--ink);border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.82rem;max-width:78%}
+.hero-chip b{color:var(--brand);font-size:.95rem}
+.hero-chip svg{flex:none}
+
+/* ---------- section base ---------- */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:var(--bg-2)}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{margin:0 0 .65rem;font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;font-weight:800;color:var(--brand)}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+
+/* ---------- feature grid ---------- */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6ea}
+.card h3{margin:.55rem 0 .45rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,#e3f0f8,#cfe6f5);color:var(--brand);font-weight:800;font-size:.86rem}
+
+/* ---------- filter / sources ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.86rem;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:min(100%,260px)}
+.search-box input{border:0;outline:none;background:none;font-size:.9rem;width:100%;color:var(--ink);padding:.35rem 0}
+.search-box button{width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;flex:none}
+.filter-empty{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.filter-empty.show{display:block}
+.source-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.source-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.source-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.source-body h3{margin:0;font-size:1.04rem}
+.source-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.tag{font-size:.74rem;padding:.2rem .55rem;border-radius:6px;background:#e9f2f8;color:var(--brand-2);font-weight:600}
+.tag.hot{background:#fdf0dc;color:var(--accent-2)}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;could:0}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.2rem 1.25rem;box-shadow:var(--shadow-sm)}
+.step b.num{position:absolute;top:-14px;left:1.2rem;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(140deg,var(--brand),var(--brand-3));color:#fff;font-size:.92rem;box-shadow:var(--shadow-sm)}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#d9efe8;color:var(--ok);display:grid;place-items:center;font-size:.78rem;font-weight:800}
+
+/* ---------- stats band ---------- */
+.band{background:linear-gradient(120deg,#123d6b,#1b6fa0);color:#fff;border-radius:20px;padding:2rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.band b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:#ffd28a}
+.band span{font-size:.85rem;color:#cfe2f1}
+
+/* ---------- reviews ---------- */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:.7rem;transition:transform .2s,box-shadow .2s}
+.review:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.review p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.review .who{display:flex;align-items:center;gap:.65rem;font-size:.86rem;color:var(--ink-3)}
+.review .who img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.review .who b{color:var(--ink);display:block;font-size:.9rem}
+.review-actions{display:flex;gap:.6rem;align-items:center;margin-top:.2rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-3);padding:.3rem .6rem;border-radius:8px;border:1px solid var(--line);transition:.2s}
+.act:hover{color:var(--brand);border-color:var(--brand-3);background:#f2f8fc}
+.act[aria-pressed="true"]{color:var(--accent-2);border-color:#f0c98a;background:#fdf5e6;font-weight:700}
+.more-btn{margin-top:.7rem;font-size:.84rem;color:var(--brand-2);font-weight:700}
+.more-body{display:none;font-size:.88rem;color:var(--ink-2);background:#f2f8fc;border-radius:10px;padding:.7rem .85rem;border-left:3px solid var(--brand-3)}
+.more-body.open{display:block}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.15rem;text-align:left;font-weight:700;font-size:.96rem;color:var(--brand)}
+.qa button span.plus{flex:none;width:26px;height:26px;border-radius:8px;background:#e9f2f8;color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .2s}
+.qa button[aria-expanded="true"] span.plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.qa .ans{display:none;padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--ink-2)}
+.qa .ans.open{display:block}
+
+/* ---------- join ---------- */
+.join{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:start}
+.join-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin-bottom:.35rem}
+.field input,.field select,.field textarea{width:100%;padding:.68rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfdfe;transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(47,158,196,.16)}
+.form-note{font-size:.8rem;color:var(--ink-3);margin:.6rem 0 0}
+.form-ok{display:none;margin-top:.9rem;padding:.75rem .9rem;border-radius:10px;background:#e5f4ef;color:#146b55;font-size:.88rem;font-weight:600}
+.form-ok.show{display:block}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0e2c49;color:#b9cee0;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a:hover{color:#ffd28a}
+.footer-logo{font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.footer-bottom{margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8faac2}
+
+/* ---------- floating ---------- */
+.to-top{position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#17212c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-media{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1.15rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav a{display:block;padding:.7rem .8rem}
+  .header-cta{display:none}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .join{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr;padding:1.5rem 1rem}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.5rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"臻源汇私人精品货源网站",
+  "alternateName":"臻源汇货源",
+  "url":"https://www.zhenyuanhui.example/",
+  "description":"私人精品货源网站，汇聚源头工厂直供的服饰、美妆、家居、数码精品货源，支持一件代发与小批量拿样。",
+  "foundingDate":"2016-03-08",
+  "areaServed":"中国",
+  "sameAs":["https://www.zhenyuanhui.example/about"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"招商与货源咨询",
+    "telephone":"400-800-1688",
+    "email":"supply@zhenyuanhui.example",
+    "availableLanguage":"zh-CN"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"一件代发与库存同步"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"小批量拿样与打版"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"私人精品货源网站",
+  "url":"https://www.zhenyuanhui.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhenyuanhui.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="臻源汇私人精品货源网站首页">
+      <span class="logo-mark" aria-hidden="true">臻</span>
+      <span>私人精品货源网站<small>ZHENYUANHUI SUPPLY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#sources">货源频道</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#factory">源头直供</a></li>
+        <li><a href="#voices">客户反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">申请入驻</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="hero-tag"><i aria-hidden="true"></i>源头工厂 · 精品严选 · 一件代发</p>
+        <h1>私人精品货源网站，让每一款好货都<em>直连源头</em></h1>
+        <p class="lead">臻源汇私人精品货源网站整合服饰、美妆、家居、数码四大品类的源头工厂直供资源，为电商卖家、直播间与实体店主提供可追溯的精品货源、小批量拿样支持与实时库存同步服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sources">浏览货源频道</a>
+          <a class="btn btn-ghost" href="#process">了解合作流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>2,860+</b><span>合作源头工厂</span></li>
+          <li><b>18,400+</b><span>在售精品SKU</span></li>
+          <li><b>96.8%</b><span>48小时发货率</span></li>
+          <li><b>11年</b><span>供应链服务经验</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=70" alt="私人精品货源网站的仓库货架与打包作业区，员工正在核对直供商品" width="1000" height="750" loading="eager" decoding="async">
+        <div class="hero-chip">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a6ba8" stroke-width="2" aria-hidden="true"><path d="M3 7h18M6 7v11h12V7M9 11h6"/></svg>
+          <span><b>今日上新 128 款</b>每款均附工厂实拍与质检报告</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 平台优势 -->
+  <section id="advantages" aria-labelledby="adv-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform Advantages</span>
+        <h2 id="adv-title">为什么卖家更愿意把货源放在这里</h2>
+        <p>做精品货源，拼的不是海量SKU的堆叠，而是每一款商品都能经得起售前比对与售后追问。我们把选品、验货、发货、售后四件事拆开做深，私人精品货源网站的价值就体现在这些不起眼的环节里。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>工厂直供，链路更短</h3>
+          <p>跳过二级三级批发环节，商品从工厂产线直接进入供货池，同款商品的报价更具优势，也让成本核算更清晰可控。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>小批量拿样，先测后卖</h3>
+          <p>多数品类支持1件起拿样，服饰打版可指定面料克重，先小规模验证款式与转化，再决定补货节奏，避免库存压手。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>千余工厂，多点备货</h3>
+          <p>同为不押库存的轻资产运营思路，我们把热销款式同时对接两到三家工厂，避免单一 supplier 断货拖慢店铺节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>库存同步，超卖可控</h3>
+          <p>供货池库数据定时同步，缺货与预售状态前置标记，减少下单后才发现断货的尴尬，售后纠纷随之下降。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 货源频道 -->
+  <section id="sources" aria-labelledby="src-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Source Channels</span>
+        <h2 id="src-title">四大精品货源频道，按需筛选</h2>
+        <p>服饰、美妆、家居、数码四条线各有独立的验货标准。你可以按品类筛选，也可以直接搜索具体款式关键词，页面上方的筛选会即时给出结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按品类筛选货源">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部货源</button>
+          <button class="chip" type="button" data-filter="apparel" aria-pressed="false">服饰精品</button>
+          <button class="chip" type="button" data-filter="beauty" aria-pressed="false">美妆个护</button>
+          <button class="chip" type="button" data-filter="home" aria-pressed="false">家居日用</button>
+          <button class="chip" type="button" data-filter="digital" aria-pressed="false">数码配件</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search" aria-label="货源搜索">
+          <label class="sr-only" for="searchInput">搜索货源关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索：羊绒、香薰、收纳…" autocomplete="off">
+          <button type="submit" aria-label="提交搜索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="sourceGrid">
+        <article class="card source-card" data-cat="apparel" data-key="羊绒 针织 女装 保暖">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70" alt="服饰精品频道的羊绒针织衫平铺展示，质地细腻" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>服饰精品 · 羊绒针织</h3>
+            <p>纯山羊绒含量标称90%以上，支持按克重与领型定制，冬季首单可先拿3件对比手感，再定补货计划。</p>
+            <div class="tags"><span class="tag">小批量拿样</span><span class="tag hot">冬季热销</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="beauty" data-key="香薰 精油 个护 洗护">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="美妆个护频道的无火香薰与精油瓶陈列，玻璃瓶身通透" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>美妆个护 · 无火香薰</h3>
+            <p>藤条扩香与精油组合装，提供备案资料与检测报告，包装支持贴牌与外盒换图，适合礼盒装组合销售。</p>
+            <div class="tags"><span class="tag">资质齐全</span><span class="tag">支持贴牌</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="home" data-key="收纳 家居 布艺 日用">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=70" alt="家居日用频道的桌面收纳盒与布艺杂物篮，摆放整齐" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>家居日用 · 桌面收纳</h3>
+            <p>可折叠布艺收纳盒与亚克力桌面托盘，颜色按季节配色更替，单款最小起订量低，周转周期短。</p>
+            <div class="tags"><span class="tag">低起订量</span><span class="tag">季节配色</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="digital" data-key="数码 配件 充电 数据线">
+          <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=70" alt="数码配件频道的充电线与移动电源套装特写，线材接口清晰" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>数码配件 · 充电套装</h3>
+            <p>快充数据线与移动电源组合，工厂提供老化测试记录，支持定制线材长度与颜色组合，实拍图可授权使用。</p>
+            <div class="tags"><span class="tag">老化测试</span><span class="tag">图源授权</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="apparel" data-key="服饰 羽绒 外套 工装">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="服饰精品频道的工装外套挂着展示，版型挺括" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>服饰精品 · 工装外套</h3>
+            <p>挺括面料与走线加固工艺，支持换标、改洗水唛，适合做自有品牌的轻运动工装线，打样周期约7天。</p>
+            <div class="tags"><span class="tag">换标定制</span><span class="tag hot">打版快</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="home" data-key="香氛 家居 蜡烛 礼盒">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26c4c5c9c6b?auto=format&fit=crop&w=800&q=70" alt="家居日用频道的香氛蜡烛与玻璃杯礼盒套装，暖色氛围" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>家居日用 · 香氛礼盒</h3>
+            <p>大豆蜡香氛蜡烛配木盖与礼盒，含六种香型可选，节庆礼赠场景转化高，可配定制贺卡插入件。</p>
+            <div class="tags"><span class="tag">节庆礼赠</span><span class="tag">六种香型</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="digital" data-key="数码 手机 支架 保护壳">
+          <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=800&q=70" alt="数码配件频道的手机磁吸支架与保护壳陈列，材质有光泽" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>数码配件 · 磁吸支架</h3>
+            <p>铝合金支架与磁吸保护壳配套供应，机型覆盖主流新机，模具更新速度快，支持小批量混色调配。</p>
+            <div class="tags"><span class="tag">主流机型</span><span class="tag">混色拿货</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="beauty" data-key="美妆 面膜 精华 护肤">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="美妆个护频道的精华液滴管瓶与面膜包装，桌面光线柔和" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>美妆个护 · 精华护肤</h3>
+            <p>玻尿酸与烟酰胺线精华及贴片面膜，工厂可提供小样试配，包装彩盒与瓶身均有备案，适合直播间试推。</p>
+            <div class="tags"><span class="tag">可试配</span><span class="tag">备案齐全</span></div>
+          </div>
+        </article>
+
+        <article class="card source-card" data-cat="home" data-key="厨房 家居 餐具 用品">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="家居日用频道的陶瓷餐具与厨房收纳罐，摆台干净简洁" loading="lazy" width="800" height="500">
+          <div class="source-body">
+            <h3>家居日用 · 陶瓷餐厨</h3>
+            <p>釉下彩陶瓷餐具与密封杂粮罐，工厂直发包装防震处理，支持同系列组合成套装销售，客单价更好做。</p>
+            <div class="tags"><span class="tag">组合套装</span><span class="tag">防震包装</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的货源，试试换个关键词，例如「香薰」「收纳」「充电」。</p>
+    </div>
+  </section>
+
+  <!-- 合作流程 -->
+  <section id="process" aria-labelledby="proc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cooperation Process</span>
+        <h2 id="proc-title">从注册到稳定出货，四步走完</h2>
+        <p>不少新手第一次接触私人精品货源网站，最关心的是「多久能开始卖」。把流程讲清楚，比承诺多少天更实在。下面是我们与卖家协作的标准节奏。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <b class="num" aria-hidden="true">1</b>
+          <h3>登记与选品</h3>
+          <p>填写主营品类与目标客群，平台按类目推送匹配工厂与推荐款，附上近期动销数据供参考。</p>
+        </article>
+        <article class="step">
+          <b class="num" aria-hidden="true">2</b>
+          <h3>拿样验货</h3>
+          <p>确认款式后提交拿样申请，多数品类1件起拿，收到样品核对面料、做工与包装，再决定是否上架。</p>
+        </article>
+        <article class="step">
+          <b class="num" aria-hidden="true">3</b>
+          <h3>上架与同步</h3>
+          <p>获取图源授权与参数资料，上传商品页；库数据按小时同步，预售与缺货状态同步标记在供货池。</p>
+        </article>
+        <article class="step">
+          <b class="num" aria-hidden="true">4</b>
+          <h3>代发与售后</h3>
+          <p>订单自动推给工厂，48小时内发出，物流节点回传；质量问题先行赔付，售后工单当日响应。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2rem" aria-label="平台运行数据">
+        <div><b>48h</b><span>发货时效中位数</span></div>
+        <div><b>1件</b><span>多数品类起样量</span></div>
+        <div><b>7天</b><span>服饰打版周期</span></div>
+        <div><b>当日</b><span>售后工单响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 源头直供 -->
+  <section id="factory" aria-labelledby="fac-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="kicker">Factory Direct</span>
+            <h2 id="fac-title">源头发货，才是精品货源网站的底色</h2>
+            <p>所谓精品，不只是一张精修主图。我们把验货动作前置到工厂出货之前：抽检、留样、记录批次，卖家的售前答复才有依据，售后也有可追溯的凭据。</p>
+          </div>
+          <ul class="checklist">
+            <li>工厂资质与生产许可提前核验，进入供货池需通过两轮实地核厂。</li>
+            <li>每款精品附实拍图与质检要点，面料成分与尺寸表按批次校对。</li>
+            <li>热销款双厂备份，任一方产线排期紧张时可切换供货，不断单。</li>
+            <li>包装按类目统一防震与防潮处理，跨境与电商可共用同一套出箱标准。</li>
+            <li>售后问题先行赔付，责任归属后置核查，避免卖家在评价区被拖住。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=70" alt="源头工厂车间内的质检工位，工作人员正在对精品货源进行抽检与记录" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- 客户反馈 -->
+  <section id="voices" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Seller Voices</span>
+        <h2 id="voice-title">来自不同经营场景的真实反馈</h2>
+        <p>做直播、开小店、跑批发的卖家，对货源的诉求并不相同。下面几位合作方的反馈，覆盖面横跨选品、拿样、发货与售后四个环节。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="review">
+          <p>「最初只是抱着试试看的心态拿了三件羊绒针织，手感过了才敢上架。补货时工厂排期有点紧，平台换了备份厂发，速度没掉。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="服饰类电商卖家林女士的头像" loading="lazy" width="120" height="120">
+            <span><b>林女士</b>服饰店铺主理人</span>
+          </div>
+          <button class="more-btn" type="button" aria-expanded="false">展开更多</button>
+          <div class="more-body">补充反馈：冬季客单价提升约两成，退换率控制在一成以内，主要原因是尺码表与实物一致，售前问询环节省了不少时间。</div>
+          <div class="review-actions">
+            <button class="act" type="button" data-like aria-pressed="false">有用 <span class="like-count">26</span></button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <p>「我们做直播间，最怕的是刚讲了半小时货就没了。库存同步这个功能看着朴素，实际上救了好几场直播的转化率。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="直播间运营负责人陈先生头像" loading="lazy" width="120" height="120">
+            <span><b>陈先生</b>直播间运营负责人</span>
+          </div>
+          <button class="more-btn" type="button" aria-expanded="false">展开更多</button>
+          <div class="more-body">补充反馈：缺货状态会提前在供货池标记出来，选品表可以直接按可售状态排序，排播计划做得比以前从容。</div>
+          <div class="review-actions">
+            <button class="act" type="button" data-like aria-pressed="false">有用 <span class="like-count">41</span></button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <p>「香薰礼盒这类偏季节性的货，起订量友好很关键。先小批量试，卖得动再加，压货的压力小了很多。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=70" alt="家居礼品店店主吴女士头像" loading="lazy" width="120" height="120">
+            <span><b>吴女士</b>家居礼品店店主</span>
+          </div>
+          <button class="more-btn" type="button" aria-expanded="false">展开更多</button>
+          <div class="more-body">补充反馈：节前一个月补了两轮货，包装防震做得比较扎实，破损率比之前的渠道低，客户投诉也少。</div>
+          <div class="review-actions">
+            <button class="act" type="button" data-like aria-pressed="false">有用 <span class="like-count">33</span></button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">新手最常问的六个问题</h2>
+        <p>关于私人精品货源网站的规则、费用与时效，这里统一说明。若还有疑问，可在下方表单留下信息，我们会按你的品类给出具体回复。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button type="button" aria-expanded="false">入驻需要缴纳保证金吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">正常经营的卖家无需额外保证金，平台按品类收取一定服务费用，具体标准在合作确认前会书面列明，不存在事后追加的情况。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">一件代发的发货时效是多少？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">现货类商品在订单推送后48小时内发出，非现货款式以预排期注明为准；服饰类打版定制的周期通常在7天左右，会在合同里写明。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">可以拿到商品的实拍图与视频吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">可以。进入供货池的精品货源均提供不少于六张实拍图与一段短视频，支持授权用于商品详情页与直播间展示，授权范围随报价一并发你。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">有质量问题怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">确认属于产品本身质量问题的，平台先行赔付给买家，再由平台与工厂核算责任。卖家只需提供图片或视频凭证，工单当日响应。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">支持贴牌或换标吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">多数品类支持换洗水唛、彩盒换图与定制贺卡，具体的最小起订量由工厂工艺决定。我们有专门的定制对接同事协助确认细节与打样。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">我可以只做某一个品类吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans">完全可以，而且我们更建议先聚焦单一品类做深。私人精品货源网站按品类推送工厂与动销参考数据，聚焦之后选品效率会明显提高。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入驻表单 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="kicker">Join Us</span>
+            <h2 id="join-title">留下你的经营信息，我们按品类推荐工厂</h2>
+            <p>与其在几千款货源里翻找，不如告诉我们你的销售场景与客单价区间。收到信息后，我们会挑出三到五家匹配的源头工厂，附上拿样建议。</p>
+          </div>
+          <ul class="checklist">
+            <li>信息仅用于货源匹配与回访，不做其他用途。</li>
+            <li>工作日 24 小时内给出首次回复。</li>
+            <li>首次沟通会说明服务费用标准与结算方式。</li>
+          </ul>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <div class="field">
+            <label for="fname">称呼</label>
+            <input id="fname" name="fname" type="text" placeholder="例：王先生" required>
+          </div>
+          <div class="field">
+            <label for="fcontact">联系方式</label>
+            <input id="fcontact" name="fcontact" type="text" placeholder="手机号或微信号" required>
+          </div>
+          <div class="field">
+            <label for="fcat">主营品类</label>
+            <select id="fcat" name="fcat">
+              <option value="服饰精品">服饰精品</option>
+              <option value="美妆个护">美妆个护</option>
+              <option value="家居日用">家居日用</option>
+              <option value="数码配件">数码配件</option>
+              <option value="多品类经营">多品类经营</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fmsg">销售场景与期望客单价</label>
+            <textarea id="fmsg" name="fmsg" rows="3" placeholder="例：直播间为主，客单价80-150元，想先拿样测试"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">提交入驻申请</button>
+          <p class="form-note">提交即表示同意平台就货源匹配事宜与你联系。</p>
+          <div class="form-ok" id="formOk" role="status">已收到你的信息，我们会在工作日 24 小时内联系你。</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">私人精品货源网站</div>
+        <p style="margin:0;color:#9fbbd2;font-size:.86rem">臻源汇供应链：源头工厂直供、小批量拿样与一件代发，服务电商卖家、直播间与实体店主，让精品货源的对接更透明、更可控。</p>
+      </div>
+      <div>
+        <h4>货源频道</h4>
+        <ul>
+          <li><a href="#sources">服饰精品货源</a></li>
+          <li><a href="#sources">美妆个护货源</a></li>
+          <li><a href="#sources">家居日用货源</a></li>
+          <li><a href="#sources">数码配件货源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作支持</h4>
+        <ul>
+          <li><a href="#process">合作流程说明</a></li>
+          <li><a href="#factory">源头直供标准</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#join">申请入驻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-800-1688</li>
+          <li>邮箱：supply@zhenyuanhui.example</li>
+          <li>工作时间：周一至周六 9:00-18:30</li>
+          <li>地址：浙江省杭州市滨江区源汇产业园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 臻源汇私人精品货源网站 · 保留所有权利</span>
+      <span>源头工厂直供 · 一件代发货源平台 · 小批量拿样</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* --- 移动端导航折叠 --- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* --- 导航高亮 --- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('is-active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('is-active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* --- 货源筛选 + 搜索 --- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sourceGrid .source-card'));
+  var empty = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+  });
+  var timer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(applyFilter, 220);
+  });
+
+  /* --- 点赞 --- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  /* --- Toast --- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* --- 复制链接 --- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('链接复制失败，请手动复制地址栏');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* --- 评论展开 --- */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.parentElement.querySelector('.more-body');
+      var open = body.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开更多';
+    });
+  });
+
+  /* --- FAQ 折叠 --- */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var ans = btn.parentElement.querySelector('.ans');
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* --- 入驻表单 --- */
+  var joinForm = document.getElementById('joinForm');
+  var formOk = document.getElementById('formOk');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname');
+    var contact = document.getElementById('fcontact');
+    if(!name.value.trim() || !contact.value.trim()){
+      showToast('请填写称呼与联系方式');
+      (!name.value.trim() ? name : contact).focus();
+      return;
+    }
+    formOk.classList.add('show');
+    showToast('申请已提交，感谢你的信任');
+    joinForm.reset();
+    setTimeout(function(){ formOk.classList.remove('show'); }, 6000);
+  });
+
+  /* --- 回到顶部 --- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 520);
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
