@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蛙漫漫画官网_蛙漫漫画官网入口与正版阅读_蛙漫漫画官方在线看</title>
+<meta name="description" content="蛙漫漫画官网是正版漫画在线阅读平台，提供蛙漫漫画官网入口、热门连载、分类榜单与离线缓存，支持多端同步畅读。">
+<meta name="keywords" content="蛙漫漫画官网,蛙漫漫画官网入口,蛙漫漫画官方在线看,正版漫画在线阅读">
+<link rel="canonical" href="https://www.waman-comic.example/">
+<meta property="og:title" content="蛙漫漫画官网_蛙漫漫画官网入口与正版阅读_蛙漫漫画官方在线看">
+<meta property="og:description" content="蛙漫漫画官网正版在线阅读平台，热门连载、分类榜单、离线缓存与多端同步。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-primary:#1f7a5c;
+  --c-primary-dark:#14513c;
+  --c-primary-light:#e6f4ef;
+  --c-accent:#e0683a;
+  --c-accent-light:#fdf0e9;
+  --c-ink:#16211d;
+  --c-ink-soft:#41524c;
+  --c-muted:#6c7f78;
+  --c-line:#d7e4de;
+  --c-bg:#f4f9f7;
+  --c-card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,81,60,.10);
+  --shadow-hover:0 14px 34px rgba(20,81,60,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-dark);text-decoration:none}
+a:hover{color:var(--c-accent)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.9vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,247,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.45rem);
+  font-weight:800;color:var(--c-primary-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),#3ba57d);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,122,92,.35);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  font-size:.93rem;color:var(--c-ink-soft);transition:.2s;
+}
+.nav-list a:hover{background:var(--c-primary-light);color:var(--c-primary-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--c-card);border:1px solid var(--c-line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--c-ink);cursor:pointer;
+}
+.header-search{display:flex;align-items:center;gap:.4rem}
+.header-search input{
+  border:1px solid var(--c-line);background:var(--c-card);border-radius:999px;
+  padding:.45rem .9rem;font-size:.9rem;width:11rem;color:var(--c-ink);
+  transition:.2s;
+}
+.header-search input:focus{border-color:var(--c-primary);box-shadow:0 0 0 3px rgba(31,122,92,.14);outline:none}
+.header-search button{
+  border:none;border-radius:999px;background:var(--c-primary);color:#fff;
+  padding:.45rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.header-search button:hover{background:var(--c-primary-dark)}
+
+@media (max-width:900px){
+  .header-search{display:none}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--c-card);border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow);padding:.7rem 1.1rem 1rem;display:none;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.6rem .8rem;font-size:1rem}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 8%,rgba(224,104,58,.16),transparent 46%),
+    linear-gradient(160deg,#eaf6f1 0%,#f7fbf9 55%,#eef6f2 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--c-line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--c-primary-light);color:var(--c-primary-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid #cbe6dd;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);color:var(--c-primary-dark)}
+.hero h1 em{font-style:normal;color:var(--c-accent)}
+.hero-desc{color:var(--c-ink-soft);max-width:34rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--c-primary);color:#fff;box-shadow:0 8px 20px rgba(31,122,92,.28)}
+.btn-primary:hover{background:var(--c-primary-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--c-card);color:var(--c-primary-dark);border-color:var(--c-line)}
+.btn-ghost:hover{border-color:var(--c-primary);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,3vw,1.6rem);color:var(--c-primary-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--c-muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow-hover);
+  border:1px solid #fff;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:var(--c-card);
+  border-radius:14px;padding:.65rem .95rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.85rem;
+  border:1px solid var(--c-line);
+}
+.hero-badge b{color:var(--c-accent)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:8px;bottom:-10px}
+}
+
+/* Section basics */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head p{color:var(--c-ink-soft);margin-bottom:.2rem}
+.section-tag{color:var(--c-accent);font-weight:700;font-size:.86rem;letter-spacing:.08em}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--c-line);background:var(--c-card);border-radius:999px;
+  padding:.46rem 1rem;font-size:.88rem;color:var(--c-ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark)}
+.chip[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;font-weight:600}
+.search-inline{display:flex;gap:.5rem;margin-left:auto}
+.search-inline input{
+  border:1px solid var(--c-line);border-radius:999px;padding:.46rem 1rem;font-size:.9rem;
+  background:var(--c-card);min-width:0;width:13rem;color:var(--c-ink);
+}
+.search-inline input:focus{border-color:var(--c-primary);outline:none;box-shadow:0 0 0 3px rgba(31,122,92,.14)}
+@media (max-width:640px){.search-inline{margin-left:0;width:100%}.search-inline input{width:100%}}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9ddd1}
+.card-thumb{position:relative;aspect-ratio:16/10;background:#e8f1ee}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(20,81,60,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;margin:0}
+.card-body p{font-size:.87rem;color:var(--c-muted);margin:0;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--c-muted)}
+.heart{
+  background:none;border:1px solid var(--c-line);border-radius:999px;
+  padding:.22rem .62rem;font-size:.8rem;cursor:pointer;color:var(--c-ink-soft);transition:.2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.heart:hover{border-color:var(--c-accent);color:var(--c-accent)}
+.heart.on{background:var(--c-accent-light);border-color:#f0bda6;color:var(--c-accent);font-weight:600}
+.empty-hint{grid-column:1/-1;text-align:center;color:var(--c-muted);padding:2rem;border:1px dashed var(--c-line);border-radius:var(--radius);background:var(--c-card)}
+
+/* News */
+.news-wrap{display:grid;grid-template-columns:1.35fr .95fr;gap:1.4rem}
+@media (max-width:860px){.news-wrap{grid-template-columns:1fr}}
+.news-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1rem 1.1rem;transition:.22s;
+}
+.news-item:hover{border-color:#b9ddd1;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--c-accent);font-weight:600}
+.news-item h3{font-size:1.02rem;margin:.28rem 0 .35rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--c-ink-soft)}
+.panel{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0}
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:.75rem;align-items:baseline;
+  padding:.62rem 0;border-bottom:1px dashed var(--c-line);font-size:.92rem;
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rk);flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:8px;
+  background:var(--c-primary-light);color:var(--c-primary-dark);font-weight:700;font-size:.8rem;
+  display:grid;place-items:center;
+}
+.rank-list li span{margin-left:auto;color:var(--c-muted);font-size:.8rem;white-space:nowrap}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+.about-grid ul{color:var(--c-ink-soft)}
+.about-grid li{margin-bottom:.55rem}
+.feature-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.4rem}
+.feature{
+  background:var(--c-primary-light);border:1px solid #cbe6dd;border-radius:12px;padding:1rem;
+}
+.feature strong{display:block;color:var(--c-primary-dark);margin-bottom:.2rem}
+.feature span{font-size:.86rem;color:var(--c-ink-soft)}
+
+/* Comments */
+.comment-box{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem 1.25rem}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--c-line)}
+.comment:last-of-type{border-bottom:none}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--c-primary);color:#fff;font-weight:700;font-size:.9rem;
+}
+.comment b{font-size:.92rem}
+.comment small{color:var(--c-muted);margin-left:.5rem;font-size:.78rem}
+.comment p{margin:.2rem 0 0;font-size:.9rem;color:var(--c-ink-soft)}
+.more-btn{
+  margin-top:1rem;background:var(--c-primary-light);border:1px solid #cbe6dd;
+  color:var(--c-primary-dark);border-radius:999px;padding:.55rem 1.2rem;font-size:.9rem;cursor:pointer;
+  transition:.2s;
+}
+.more-btn:hover{background:#d9ece5}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--c-ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--c-primary-light)}
+.faq-q::after{content:"＋";color:var(--c-primary);font-weight:700;flex:0 0 auto;transition:.2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--c-ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:#123a2c;color:#cfe5dc;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.site-footer a{color:#e7f4ee}
+.site-footer a:hover{color:#ffb693}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fc3b7;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--c-primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(20,81,60,.32);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--c-primary-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蛙漫漫画官网首页">
+      <span class="logo-mark" aria-hidden="true">蛙</span>
+      蛙漫漫画官网
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#recommend">热门连载</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#ranking">人气榜单</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#comments">读者评论</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" id="topSearchForm" role="search" aria-label="站内作品搜索">
+      <input type="search" id="topSearchInput" placeholder="搜索作品或题材" aria-label="搜索作品名称">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">正版授权 · 全端同步 · 每日更新</span>
+        <h1>蛙漫漫画官网，把<em>正版好漫画</em>装进你的口袋</h1>
+        <p class="hero-desc">蛙漫漫画官网是一个面向中文读者的正版漫画在线阅读平台。我们聚合热血、恋爱、悬疑、日常治愈等多元题材，官方授权作品稳定更新，支持浏览器直接阅读、收藏夹云端同步与离线缓存，让你在地铁、午休或深夜任何时段都能追更不中断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">开始阅读热门作品</a>
+          <a class="btn btn-ghost" href="#about">了解官网正版保障</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4,200+</strong><span>正版上架作品</span></div>
+          <div><strong>180万</strong><span>注册读者</span></div>
+          <div><strong>每日18:00</strong><span>固定更新时间</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/waman-hero/860/620" alt="蛙漫漫画官网阅读界面展示多种题材的正版漫画作品封面" width="860" height="620" loading="eager">
+        <div class="hero-badge">本周新上架 <b>96</b> 部作品</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">RECOMMEND</span>
+        <h2>蛙漫漫画官网热门连载推荐</h2>
+        <p>按题材筛选你想看的作品，也可以直接输入关键词搜索。每一部作品都标注了分类与更新状态，点一下爱心即可加入你的个人追更列表。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-chips" id="filterChips" role="group" aria-label="题材筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="热血" aria-pressed="false">热血</button>
+          <button class="chip" type="button" data-cat="恋爱" aria-pressed="false">恋爱</button>
+          <button class="chip" type="button" data-cat="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-cat="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" type="button" data-cat="奇幻" aria-pressed="false">奇幻</button>
+        </div>
+        <form class="search-inline" id="listSearchForm" role="search">
+          <input type="search" id="listSearchInput" placeholder="输入作品名关键词" aria-label="在列表中搜索作品">
+        </form>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="热血" data-title="潮汐狩猎者">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-01/520/330" alt="潮汐狩猎者漫画封面：少年立于汹涌海潮前的热血场景" width="520" height="330" loading="lazy">
+            <span class="card-tag">热血</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐狩猎者</h3>
+            <p>被潮声选中的少年，在海上都市与巨兽周旋，每周三更新。</p>
+            <div class="card-meta">
+              <span>更新至 132 话</span>
+              <button class="heart" type="button" data-likes="1286" aria-pressed="false">♥ 1286</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="午后的信笺">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-02/520/330" alt="午后的信笺漫画封面：窗边书桌与一封手写信的恋爱氛围" width="520" height="330" loading="lazy">
+            <span class="card-tag">恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>午后的信笺</h3>
+            <p>错投十年的信，让两人在旧书店里重新遇见彼此。</p>
+            <div class="card-meta">
+              <span>更新至 78 话</span>
+              <button class="heart" type="button" data-likes="964" aria-pressed="false">♥ 964</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七号档案室">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-03/520/330" alt="第七号档案室漫画封面：昏暗走廊中递出的神秘档案" width="520" height="330" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号档案室</h3>
+            <p>档案管理员发现每份卷宗都对应一位失踪者的记忆。</p>
+            <div class="card-meta">
+              <span>更新至 45 话</span>
+              <button class="heart" type="button" data-likes="1522" aria-pressed="false">♥ 1522</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="山葵小食堂">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-04/520/330" alt="山葵小食堂漫画封面：暖色灯光下的小餐馆与一碗热汤" width="520" height="330" loading="lazy">
+            <span class="card-tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>山葵小食堂</h3>
+            <p>深夜营业的小店，用一碗饭接住每位客人的心事。</p>
+            <div class="card-meta">
+              <span>更新至 61 话</span>
+              <button class="heart" type="button" data-likes="1104" aria-pressed="false">♥ 1104</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻" data-title="云上铸剑师">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-05/520/330" alt="云上铸剑师漫画封面：悬浮云城中的巨大熔炉与长剑" width="520" height="330" loading="lazy">
+            <span class="card-tag">奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>云上铸剑师</h3>
+            <p>以云为炉、以风为锤，铸剑学徒踏上寻回师父的旅程。</p>
+            <div class="card-meta">
+              <span>更新至 88 话</span>
+              <button class="heart" type="button" data-likes="1338" aria-pressed="false">♥ 1338</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-title="铁轨尽头的光">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-06/520/330" alt="铁轨尽头的光漫画封面：黄昏铁道旁的少年与列车" width="520" height="330" loading="lazy">
+            <span class="card-tag">热血</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨尽头的光</h3>
+            <p>一支濒临解散的少年接力队，用最后一年冲向终点线。</p>
+            <div class="card-meta">
+              <span>更新至 54 话</span>
+              <button class="heart" type="button" data-likes="872" aria-pressed="false">♥ 872</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="海风与柠檬汽水">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-07/520/330" alt="海风与柠檬汽水漫画封面：夏日海边与玻璃瓶汽水的恋爱画面" width="520" height="330" loading="lazy">
+            <span class="card-tag">恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>海风与柠檬汽水</h3>
+            <p>转学生与摄影部部长的整个夏天，被装进一卷胶片里。</p>
+            <div class="card-meta">
+              <span>更新至 39 话</span>
+              <button class="heart" type="button" data-likes="1031" aria-pressed="false">♥ 1031</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="无字的灯塔">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/waman-08/520/330" alt="无字的灯塔漫画封面：暴风雨夜中孤立的灯塔剪影" width="520" height="330" loading="lazy">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>无字的灯塔</h3>
+            <p>海难年报里多出一行不该存在的日期，引出守塔人旧事。</p>
+            <div class="card-meta">
+              <span>更新至 33 话</span>
+              <button class="heart" type="button" data-likes="1207" aria-pressed="false">♥ 1207</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">UPDATES</span>
+        <h2>蛙漫漫画官网最新动态与更新资讯</h2>
+        <p>连载进度、作者访谈、活动公告与版本升级说明，都会在这里第一时间同步给每一位读者。</p>
+      </div>
+
+      <div class="news-wrap">
+        <ul class="news-list">
+          <li class="news-item">
+            <time datetime="2026-12-02">2026-12-02</time>
+            <h3>《潮汐狩猎者》第三季开启，海上都市篇正式上线</h3>
+            <p>新篇章将舞台从近海扩展到浮空港，主角在水下旧城遗迹中发现与身世相关的关键线索。官网已同步更新整季前六话，并开放高清画质选项，读者可在阅读器中直接切换竖版或双页模式。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>官网阅读器完成性能优化，首屏打开速度提升明显</h3>
+            <p>本次升级重构了图片懒加载与预取策略，弱网环境下的翻页等待时间大幅缩短；同时新增离线缓存管理入口，可查看已下载章节占用的存储空间并一键清理，长期追更的读者不再担心缓存堆积。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-21">2026-11-21</time>
+            <h3>作者访谈：《山葵小食堂》的灵感来自一间真实的深夜小馆</h3>
+            <p>在最新一期创作者对谈中，作者分享了从日常餐桌取材的创作习惯，以及如何用三页篇幅讲完一位客人的故事。访谈还透露下一单元会围绕雨天限定菜单展开，并给出数张分镜草稿供读者对照阅读。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-14">2026-11-14</time>
+            <h3>年度读者票选启动，人气榜单加入实时加权</h3>
+            <p>票选覆盖年度新作与长期连载两类，读者的追更、收藏、完整读完章节等行为都会计入加权。榜单每两小时刷新一次，结果将在月底的官网专题页公布，并附上年度编辑推荐语。</p>
+          </li>
+        </ul>
+
+        <aside class="panel" id="ranking">
+          <h3>本周人气榜单</h3>
+          <ol class="rank-list">
+            <li>第七号档案室 <span>悬疑 · 1522</span></li>
+            <li>云上铸剑师 <span>奇幻 · 1338</span></li>
+            <li>潮汐狩猎者 <span>热血 · 1286</span></li>
+            <li>无字的灯塔 <span>悬疑 · 1207</span></li>
+            <li>山葵小食堂 <span>治愈 · 1104</span></li>
+            <li>海风与柠檬汽水 <span>恋爱 · 1031</span></li>
+          </ol>
+          <p style="margin-top:1rem;font-size:.88rem;color:var(--c-muted)">榜单数据来自读者阅读与收藏行为的综合统计，仅供参考，不代表作品质量排名的绝对值。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">ABOUT</span>
+        <h2>关于蛙漫漫画官网：正版阅读与内容生态</h2>
+        <p>从授权合作到创作者扶持，从阅读体验到社区氛围，我们把每一步都围绕“让读者安心看、让作者安心画”来设计。</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <h3>我们提供的阅读体验</h3>
+          <p>蛙漫漫画官网以浏览器为主要入口，无需安装额外客户端即可打开作品。阅读器针对不同屏幕尺寸做了专门适配：手机上采用竖版单页滚动，平板自动切换为双页对开，桌面端则可自由设定画质与翻页方向。所有章节目录按更新时间倒序排列，最近阅读位置会自动记住，下次打开直接从那一格继续。</p>
+          <p>收藏夹支持云端同步，同一账号在手机、平板和电脑之间切换时，追更列表与阅读进度保持一致。对于长篇连载，我们还提供“只看未读”筛选，帮助读者快速跳过已读章节，把有限的时间留给新内容。</p>
+          <div class="feature-row">
+            <div class="feature"><strong>正版授权</strong><span>作品来源清晰，更新节奏与作者发布同步。</span></div>
+            <div class="feature"><strong>多端同步</strong><span>收藏、进度、阅读偏好跨设备一致。</span></div>
+            <div class="feature"><strong>离线缓存</strong><span>提前下载章节，通勤路上稳定阅读。</span></div>
+            <div class="feature"><strong>适老阅读</strong><span>支持大字号与高对比度，看得更省力。</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>平台原则与内容把关</h3>
+          <ul>
+            <li>所有上架作品均经过题材、画面与文本的合规审核，分级提示随作品一起展示。</li>
+            <li>连载更新遵循作者发布节奏，不擅自跳更或替换内容，断更作品会在详情页明确标注状态。</li>
+            <li>评论区鼓励围绕剧情与画风的讨论，对剧透内容提供折叠与标红提示，减少误读。</li>
+            <li>鼓励原创创作者通过官方投稿通道提交分镜与小样，审核通过后进入孵化计划。</li>
+            <li>对侵盗版内容采取下架与举报双重机制，读者可在阅读页一键提交线索。</li>
+            <li>价格与权益页面公开透明，会员与非会员的阅读范围一目了然，不设置隐藏限制。</li>
+          </ul>
+          <p style="margin-top:1rem">我们相信，良性的阅读生态来自稳定的更新、清晰的规则与讨论的氛围。蛙漫漫画官网会持续在阅读器性能、内容推荐准确度与创作者支持三件事上投入，让每一次翻页都值得。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">COMMUNITY</span>
+        <h2>读者评论与追更心得</h2>
+        <p>看看大家最近在读什么，也欢迎把自己的阅读感受写下来。</p>
+      </div>
+
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林间有风</b><small>2026-12-02</small>
+            <p>《第七号档案室》的每份档案都留了钩子，看完一话忍不住点下一话，蛙漫漫画官网的“只看未读”帮了大忙。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div>
+            <b>苏打气泡</b><small>2026-11-30</small>
+            <p>睡前看《山葵小食堂》特别合适，一话一个故事，节奏舒缓。离线缓存功能在下班地铁上很实用。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周周的笔记</b><small>2026-11-27</small>
+            <p>《云上铸剑师》的画风细节太细了，双页模式下能看清熔炉边的每一道刻痕，官网阅读器的高清选项很加分。</p>
+          </div>
+        </div>
+        <div class="comment comment-hidden" hidden>
+          <div class="avatar" aria-hidden="true">程</div>
+          <div>
+            <b>程小舟</b><small>2026-11-24</small>
+            <p>希望以后能增加按作者筛选的功能，喜欢的画师作品可以一次收齐。</p>
+          </div>
+        </div>
+        <div class="comment comment-hidden" hidden>
+          <div class="avatar" aria-hidden="true">安</div>
+          <div>
+            <b>阿安同学</b><small>2026-11-20</small>
+            <p>热气球那段剧情确实值得二刷，评论区看到有人做了时间线整理，讨论氛围很好。</p>
+          </div>
+        </div>
+        <button class="more-btn" type="button" id="moreComments" aria-expanded="false">展开更多评论</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>蛙漫漫画官网常见问题</h2>
+        <p>关于入口、账号、阅读与投稿的常见疑问，集中在这里解答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认进入的是蛙漫漫画官网？</button>
+          <div class="faq-a">请以域名与页面底部的备案信息为准。官网首页的导航结构、阅读器入口与帮助中心地址保持一致，登录页面不会要求提供与阅读无关的个人信息。遇到仿冒站点可通过页面内的举报入口提交线索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阅读进度和收藏夹会同步到其他设备吗？</button>
+          <div class="faq-a">会的。登录同一账号后，收藏、追更列表与最近阅读位置会自动同步，通常刷新页面即可看到最新状态。若同时多端打开，以最后一次翻页的记录为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些章节显示“连载中，暂未更新”？</button>
+          <div class="faq-a">这类提示代表该话仍在作者制作与审核流程中。官网遵循作者发布节奏，不会提前放出未完成内容。你可以在作品详情页点击追更，更新后会在消息中心提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离线缓存的章节会占用多少空间？</button>
+          <div class="faq-a">缓存大小与画质选项相关，标准画质约每话数兆，高清画质约为其两到三倍。阅读器设置中可以查看已用空间，并支持按作品批量清理，清理后不影响云端收藏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以向官网投稿自己的漫画作品吗？</button>
+          <div class="faq-a">可以。投稿通道接受分镜脚本、人物设定与已完成的样章。建议先提交十页左右的连续分镜与一段简短创作说明，编辑会在收到后两个工作周内反馈初审意见，通过后进入孵化计划安排连载档期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">评论区如何避免剧透影响他人？</button>
+          <div class="faq-a">发布评论时请标注是否包含最新话剧情，涉及关键转折的内容会被默认折叠并加提示。你也可以在阅读器中开启“隐藏剧透评论”，只看与你进度匹配的讨论。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蛙漫漫画官网</h4>
+        <p style="font-size:.9rem;color:#a8c9bd">正版漫画在线阅读平台，提供蛙漫漫画官网入口、热门连载、分类榜单与离线缓存，支持多端同步，让每一位读者都能稳定追更。</p>
+      </div>
+      <div>
+        <h4>阅读入口</h4>
+        <ul>
+          <li><a href="#recommend">热门连载</a></li>
+          <li><a href="#ranking">人气榜单</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与规则</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">读者社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：service@waman-comic.example</li>
+          <li>投稿：creator@waman-comic.example</li>
+          <li>更新说明：每日 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蛙漫漫画官网 · 正版漫画在线阅读</span>
+      <span>
+        <button class="btn btn-ghost" type="button" id="copyLink" style="padding:.32rem .9rem;font-size:.82rem">复制本页链接</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蛙漫漫画官网",
+  "alternateName": "蛙漫漫画官方在线阅读",
+  "url": "https://www.waman-comic.example/",
+  "description": "蛙漫漫画官网是正版漫画在线阅读平台，提供蛙漫漫画官网入口、热门连载、分类榜单与离线缓存，支持多端同步。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.waman-comic.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 820) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 题材筛选 + 关键词过滤 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var listSearchInput = document.getElementById('listSearchInput');
+  var currentCat = 'all';
+
+  function applyFilter() {
+    var kw = (listSearchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var kwOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    var hint = document.getElementById('emptyHint');
+    if (visible === 0) {
+      if (!hint) {
+        hint = document.createElement('p');
+        hint.id = 'emptyHint';
+        hint.className = 'empty-hint';
+        grid.appendChild(hint);
+      }
+      hint.textContent = '没有找到匹配的作品，试试其他关键词或切换题材分类。';
+      hint.style.display = '';
+    } else if (hint) {
+      hint.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  listSearchInput.addEventListener('input', applyFilter);
+  document.getElementById('listSearchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    applyFilter();
+    var kw = listSearchInput.value.trim();
+    showToast(kw ? '已筛选包含“' + kw + '”的作品' : '已显示全部作品');
+  });
+
+  /* 顶部搜索 */
+  document.getElementById('topSearchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('topSearchInput');
+    var kw = input.value.trim();
+    if (!kw) { showToast('请输入作品名称或题材关键词'); return; }
+    document.getElementById('recommend').scrollIntoView({ behavior: 'smooth' });
+    listSearchInput.value = kw;
+    currentCat = 'all';
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.cat === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    showToast('已为你检索“' + kw + '”');
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.heart').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.dataset.likes, 10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+      showToast(on ? '已加入追更，更新时会提醒你' : '已取消追更');
+    });
+  });
+
+  /* 4. 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  var hiddenComments = document.querySelectorAll('.comment-hidden');
+  moreBtn.addEventListener('click', function () {
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    hiddenComments.forEach(function (c) { c.hidden = expanded; });
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多评论' : '收起评论';
+  });
+
+  /* 5. FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
